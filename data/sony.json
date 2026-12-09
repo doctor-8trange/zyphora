@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "Sony Live Matches API",
-  "last_updated": "09-12-2026 03:44",
+  "last_updated": "09-12-2026 16:04",
   "app_settings": {
     "PROXY": "ON",
     "state_code": "MH",
@@ -17,7 +17,158 @@
     "SERVER_STATUS": "NORMAL",
     "USAGE_GUIDE": []
   },
-  "data": [],
+  "data": [
+    {
+      "contentId": 1090558146,
+      "video_info": {
+        "title": "MG Indian Super League 2026-27",
+        "shortDescription": "Odisha FC and FC Goa lock horns in a thrilling Indian Super League clash as both sides fight for crucial points. Catch all the action LIVE, only on Sony LIV.",
+        "longDescription": "Odisha FC and FC Goa lock horns in a thrilling Indian Super League clash as both sides fight for crucial points. Catch all the action LIVE, only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "Odisha FC vs FC Goa - 9 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/0C4AuDckR7GLF9cLQmxKKA/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          },
+          {
+            "lang_code": "HIN",
+            "lang_label": "Hindi"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG,HIN",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "09 Dec 2026, 04:00 PM",
+        "contractEndDate": "09 Dec 2026, 09:00 PM",
+        "originalAirDate": "09 Dec 2026, 04:30 PM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592924093871_ISL26_OdishaFC_vs_FC_Goa_live_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030491/1796200586450451_Indian_Super_League_2026_Match_masthead_mobile_v2_984x1182_Odissa_FC_vs_FC_Goa.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030501/179620554964057_Indian_Super_League_2026_Match_Masthead_logo_Odisha_FC_vs_FC_Goa_Live.png",
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              },
+              {
+                "audioLanguageName": "HIN",
+                "audioLanguageLabel": "Hindi"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1796812476201,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/hdntl=exp=1796898876~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2018458,Footlive0912,ENG,none~hmac=edc3116817b31d2ec68cf488f9ded6e18a0d0111519ee23b69e9d6f86e02848e/master_3000.m3u8",
+            "Date": "Wednesday 9th of December 2026 04:04:37 PM"
+          }
+        },
+        {
+          "language": "Hindi",
+          "lang_code": "HIN",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              },
+              {
+                "audioLanguageName": "HIN",
+                "audioLanguageLabel": "Hindi"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1796812477247,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/hdntl=exp=1796898880~acl=%2f*~id=82055642c634ebc65c25a0739ab1f930-1796793263314~data=hdntl,2022316,Footlive0912,HIN,none~hmac=1565227d332a8816b3c5cb22c57c879a53e378ecc176c6e4b2010932e5f06853/master_3000.m3u8",
+            "Date": "Wednesday 9th of December 2026 04:04:41 PM"
+          }
+        }
+      ]
+    }
+  ],
   "upcoming": [
     {
       "contentId": 1090557668,
@@ -125,13 +276,13 @@
       },
       "image_cdn": {
         "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796651539415650_AC26_womens_U19_india_vs_indonesia_dated_portrait_thumb.jpg",
-        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796653348551650_AC26_womens_U19_india_vs_indonesia_dated_landscape_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg",
         "masthead_mobile_v1": null,
         "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796652024393650_AC26_womens_U19_india_vs_indonesia_masthead_mobile_v2_984x1182.jpg",
         "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796652312207650_AC26_womens_U19_india_vs_indonesia_dated_masthead_logo.png",
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796653348551650_AC26_womens_U19_india_vs_indonesia_dated_landscape_thumb.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg"
       },
       "multiple_audio_links": []
     },
@@ -244,7 +395,7 @@
         "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030748/1796651470537502_champions_league_10dec_landscape_thumbnail.jpg",
         "masthead_mobile_v1": null,
         "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030565/1796303148530876_UCL26_27_Match_masthead_mobile_v2_984x1182_Arsenal_vs_Real_Madrid.jpg",
-        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030492/1796200742603321_UCL26_27_Match_Masthead_logo_Arsenal_vs_Real_Madrid_Dated.png",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030492/1796200742636321_UCL26_27_Match_Masthead_logo_Arsenal_vs_Real_Madrid_Tonight.png",
         "circular_image": null,
         "image_600x900_clean": null,
         "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030748/1796651470537502_champions_league_10dec_landscape_thumbnail.jpg"
@@ -298,14 +449,14 @@
         "originalAirDate": null
       },
       "image_cdn": {
-        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030747/1796651314638606_europa_league_matchday_6_landscape_thumbnail.jpg",
-        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030747/1796651314638606_europa_league_matchday_6_landscape_thumbnail.jpg",
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030819/1796778397771133_UEL26_Milan_vs_Sunderland_dated_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030819/1796778689163133_UEL26_Milan_vs_Sunderland_dated_landscape_thumb.jpg",
         "masthead_mobile_v1": null,
         "masthead_mobile_v2": null,
         "masthead_logo": null,
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030747/1796651314638606_europa_league_matchday_6_landscape_thumbnail.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030819/1796778689163133_UEL26_Milan_vs_Sunderland_dated_landscape_thumb.jpg"
       },
       "multiple_audio_links": []
     },
@@ -356,14 +507,14 @@
         "originalAirDate": null
       },
       "image_cdn": {
-        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132814071608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_portrait_thumb.jpg",
-        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030727/1796634940817476_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_rev_landscape_thumb.jpg",
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132830568608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_Tonight_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132866228608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_Tonight_landscape_thumb.jpg",
         "masthead_mobile_v1": null,
-        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030571/1796304971040951_UCL26_10th-Dec_combo_masthead_mobile_v2.jpg",
-        "masthead_logo": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030724/1796633551173354_UCL26_27_Match_masthead_mobile_v2_984x1182_Arsenal_vs_Real_Madrid.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030492/1796200742636321_UCL26_27_Match_Masthead_logo_Arsenal_vs_Real_Madrid_Tonight.png",
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030727/1796634940817476_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_rev_landscape_thumb.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132866228608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_Tonight_landscape_thumb.jpg"
       },
       "multiple_audio_links": []
     },
@@ -414,14 +565,14 @@
         "originalAirDate": null
       },
       "image_cdn": {
-        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796133508512608_UCL26_MD6_Liverpool_vs_Porto_promo_DDT_portrait_thumb.jpg",
-        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030727/1796634865481476_UCL26_MD6_Liverpool_vs_Porto_promo_DDT_rev_landscape_thumb.jpg",
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796133535341608_UCL26_MD6_Liverpool_vs_Porto_promo_Tonight_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796133596773608_UCL26_MD6_Liverpool_vs_Porto_promo_Tonight_landscape_thumb.jpg",
         "masthead_mobile_v1": null,
-        "masthead_mobile_v2": null,
-        "masthead_logo": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030565/1796303148577876_UCL26_27_Match_masthead_mobile_v2_984x1182_Liverpool_vs_Porto.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030495/1796200742858104_UCL26_27_Match_Masthead_logo_Liverpool_vs_FC_Porto_Tonight.png",
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030727/1796634865481476_UCL26_MD6_Liverpool_vs_Porto_promo_DDT_rev_landscape_thumb.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796133596773608_UCL26_MD6_Liverpool_vs_Porto_promo_Tonight_landscape_thumb.jpg"
       },
       "multiple_audio_links": []
     },
@@ -530,14 +681,14 @@
         "originalAirDate": null
       },
       "image_cdn": {
-        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737621760170_ISL26_Mohun-Bagan_vs_Benguluru_promo_DDT_portrait_thumb.jpg",
-        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg",
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737664221170_ISL26_Mohun-Bagan_vs_Benguluru_promo_Tonight_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737693855170_ISL26_Mohun-Bagan_vs_Benguluru_promo_Tonight_landscape_thumb.jpg",
         "masthead_mobile_v1": null,
         "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030793/1796737430341388_Indian_Super_League_2026_Match_masthead_mobile_v2_984x1182.jpg",
-        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030493/1796200582597647_Indian_Super_League_2026_Match_Masthead_logo_Mohun_Bagan_Super_Giant_vs_Bengaluru_FC_Dated.png",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030493/1796200582758647_Indian_Super_League_2026_Match_Masthead_logo_Mohun_Bagan_Super_Giant_vs_Bengaluru_FC_Tonight.png",
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737693855170_ISL26_Mohun-Bagan_vs_Benguluru_promo_Tonight_landscape_thumb.jpg"
       },
       "multiple_audio_links": []
     },
