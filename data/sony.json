@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "Sony Live Matches API",
-  "last_updated": "17-12-2026 23:24",
+  "last_updated": "18-12-2026 01:05",
   "app_settings": {
     "PROXY": "ON",
     "state_code": "MH",
@@ -17,7 +17,1463 @@
     "SERVER_STATUS": "NORMAL",
     "USAGE_GUIDE": []
   },
-  "data": [],
+  "data": [
+    {
+      "contentId": 1090559629,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch AFC Ajax take on Getafe CF in the UEFA Conference League 2026-27 as the Dutch hosts look to break into the top eight against Spanish opponents fighting to escape the elimination zone, LIVE only on Sony LIV.",
+        "longDescription": "Watch AFC Ajax take on Getafe CF in the UEFA Conference League 2026-27 as the Dutch hosts look to break into the top eight against Spanish opponents fighting to escape the elimination zone, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "AFC Ajax vs Getafe CF - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/alWqozasSNeEIxePgYc3Og/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796426836000956_UECL26_MD6_AFC_Ajax_vs_Getafe_CF_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796258334000956_UECL26_MD6_AFC_Ajax_vs_Getafe_CF_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796258334000956_UECL26_MD6_AFC_Ajax_vs_Getafe_CF_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536078750,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1712/ENG/hdntl=exp=1797622479~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120303,footlive1712,ENG,none~hmac=309891b26f9d9648f801e77a9d2b6231d4100c64a4d66b1d622edec7ec443f9f/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:40 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559634,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch Panathinaikos FC host Brighton & Hove Albion in the UEFA Conference League 2026-27 as two knockout-bound sides battle for a top-eight finish, with just two points separating them ahead of the final league-phase clash, LIVE only on Sony LIV.",
+        "longDescription": "Watch Panathinaikos FC host Brighton & Hove Albion in the UEFA Conference League 2026-27 as two knockout-bound sides battle for a top-eight finish, with just two points separating them ahead of the final league-phase clash, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/ePIgSYDiQ1mrJnvwAVYJ1A/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313808000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_Albion_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031078/1797244524351615_UECL25_26_MATCH_masthead_mobile_v2_984x1182_Panathinaikos_FC_vs_Brighton_Hove_Albion.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031078/1797244524095615_UECL25_26_MATCH_Masthead_logo_Panathinaikos_vs_Brighton_LIVE.png",
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536080070,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/hdntl=exp=1797622480~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022317,footlive1712,ENG,none~hmac=26383e41907195b36fcdf670d811bacca8d76c8115baac8662a68c3457cdbc7f/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:41 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559630,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch AS Monaco host Lincoln Red Imps FC in the UEFA Conference League 2026-27 as the table-toppers aim to maintain their dominance while the visitors battle to escape the elimination zone, LIVE only on Sony LIV.",
+        "longDescription": "Watch AS Monaco host Lincoln Red Imps FC in the UEFA Conference League 2026-27 as the table-toppers aim to maintain their dominance while the visitors battle to escape the elimination zone, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "AS Monaco vs Lincoln Red Imps FC - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/b2DHSaEXR6WJt3Lf1U2hbw/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796413712000956_UECL26_MD6_AS_Monaco_vs_Lincoln_Red_Imps_FC_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796259062000956_UECL26_MD6_AS_Monaco_vs_Lincoln_Red_Imps_FC_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796259062000956_UECL26_MD6_AS_Monaco_vs_Lincoln_Red_Imps_FC_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536081171,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:42 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559627,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch Atalanta BC take on Mjällby AIF in the UEFA Conference League 2026-27 as the sixth-placed Italian hosts look to secure their top-eight position against Swedish visitors fighting to climb the standings, LIVE only on Sony LIV.",
+        "longDescription": "Watch Atalanta BC take on Mjällby AIF in the UEFA Conference League 2026-27 as the sixth-placed Italian hosts look to secure their top-eight position against Swedish visitors fighting to climb the standings, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "Atalanta BC vs Mjällby AIF - MD 6 - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/HhloUHqYTTysVJ6-K-Qmjg/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796427034000956_UECL26_MD6_Atalanta_BC_vs_Mjallby_AIF_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796256392000956_UECL26_MD6_Atalanta_BC_vs_Mjallby_AIF_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796256392000956_UECL26_MD6_Atalanta_BC_vs_Mjallby_AIF_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536082225,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037140/footlive1712/ENG/hdntl=exp=1797622482~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037140,footlive1712,ENG,none~hmac=10ca8906d1a9820e1309d70a02283e51982ca452cefb75eb34f939db848bf62e/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:43 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559645,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch FK Kauno Žalgiris take on SC Freiburg in the UEFA Conference League 2026-27 as the German visitors look to secure their top-four standing against Lithuanian hosts eager to spring an upset, LIVE only on Sony LIV.",
+        "longDescription": "Watch FK Kauno Žalgiris take on SC Freiburg in the UEFA Conference League 2026-27 as the German visitors look to secure their top-four standing against Lithuanian hosts eager to spring an upset, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "FK Kauno Žalgiris vs SC Freiburg - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/OYu66B-PRtG9VX-BLWUj7w/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969559485149_UECL26_MD6_Zalgiris_vs_Freiburg_live_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969560571039_UECL26_MD6_Zalgiris_vs_Freiburg_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969560571039_UECL26_MD6_Zalgiris_vs_Freiburg_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536083340,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive1712/ENG/hdntl=exp=1797622483~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018458,footlive1712,ENG,none~hmac=c559183cdae3c69efb84cf28c6101c474b353ea8e4961e15c3f10bc8a5c8cb1c/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:44 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559628,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch SC Braga host KF Egnatia in the UEFA Conference League 2026-27 as the Portuguese side looks to make home advantage count and climb above the Albanian visitors in a closely contested qualification race, LIVE only on Sony LIV.",
+        "longDescription": "Watch SC Braga host KF Egnatia in the UEFA Conference League 2026-27 as the Portuguese side looks to make home advantage count and climb above the Albanian visitors in a closely contested qualification race, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "SC Braga vs KF Egnatia - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/i3W424xBTFmjSHum4gdPbA/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796427324000956_UECL26_MD6_SC_Braga_vs_KF_Egnatia_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796257380000956_UECL26_MD6_SC_Braga_vs_KF_Egnatia_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796257380000956_UECL26_MD6_SC_Braga_vs_KF_Egnatia_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536084309,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022320/footlive1712/ENG/hdntl=exp=1797622484~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022320,footlive1712,ENG,none~hmac=1a5769a3a490c6918fbbc7c1d9c0de49c46bef67fc4ea2d80ad4e5d8447243d5/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:45 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559637,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch FC Twente host FC Kairat Almaty in the UEFA Conference League 2026-27 as the Dutch side aims to close out the league phase with a top-eight finish, while the visitors look to hold on to their qualification spot, LIVE only on Sony LIV.",
+        "longDescription": "Watch FC Twente host FC Kairat Almaty in the UEFA Conference League 2026-27 as the Dutch side aims to close out the league phase with a top-eight finish, while the visitors look to hold on to their qualification spot, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "FC Twente vs FC Kairat Almaty - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/HbYHMQi6RayDq1OFZ_-O-Q/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969517200299_UECL26_MD6_Twente_vs_Almaty_live_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969542021199_UECL26_MD6_Twente_vs_Almaty_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969542021199_UECL26_MD6_Twente_vs_Almaty_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536085333,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1712/ENG/hdntl=exp=1797622485~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120301,footlive1712,ENG,none~hmac=6db0afe7f1031d02058439094c7e6b8f87af867d3e4509f5284ad51cfd1ddfce/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:46 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559640,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch Universitatea Craiova host F.C. Copenhagen in the UEFA Conference League 2026-27 as two knockout-bound sides separated by just two points battle for a place in the top eight on the final league-phase matchday, LIVE only on Sony LIV.",
+        "longDescription": "Watch Universitatea Craiova host F.C. Copenhagen in the UEFA Conference League 2026-27 as two knockout-bound sides separated by just two points battle for a place in the top eight on the final league-phase matchday, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "Universitatea Craiova vs F.C. Copenhagen - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/EpXvVTEMTQm_Luf-GeKNpQ/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796321584000956_UECL26_MD6_Universitatea_Craiova_vs_FCCopenhagen_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796321558000956_UECL26_MD6_Universitatea_Craiova_vs_FCCopenhagen_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796321558000956_UECL26_MD6_Universitatea_Craiova_vs_FCCopenhagen_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536086352,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2018457/footlive1712/ENG/hdntl=exp=1797622486~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2018457,footlive1712,ENG,none~hmac=93cfa17eb9ded7b408b54709c8db5562e6e948a552dd9ecb9e1a2d3623d739bd/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:47 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559632,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch FK Crvena Zvezda take on Trabzonspor A.Ş. in the UEFA Conference League 2026-27 as the Serbian hosts look to break into the top eight against third-placed Turkish opponents aiming to secure direct qualification, LIVE only on Sony LIV.",
+        "longDescription": "Watch FK Crvena Zvezda take on Trabzonspor A.Ş. in the UEFA Conference League 2026-27 as the Serbian hosts look to break into the top eight against third-placed Turkish opponents aiming to secure direct qualification, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "FK Crvena Zvezda vs Trabzonspor A.Ş. - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/gCKMhK8PRbiNJcMer5NWzQ/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969508061839_UECL26_MD6_Zvezda_vs_Trabzonspor_live_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969509498469_UECL26_MD6_Zvezda_vs_Trabzonspor_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969509498469_UECL26_MD6_Zvezda_vs_Trabzonspor_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536087375,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037139/footlive1712/ENG/hdntl=exp=1797622487~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037139,footlive1712,ENG,none~hmac=e63062a78c58dde0050ad04a3c743f75c76805902afa1fa0711cd0248881ea3d/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:48 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559631,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch FC Midtjylland host HNK Hajduk Split in the UEFA Conference League 2026-27 as the Danish side looks to make home advantage count and extend its narrow lead over the Croatian visitors in the standings, LIVE only on Sony LIV.",
+        "longDescription": "Watch FC Midtjylland host HNK Hajduk Split in the UEFA Conference League 2026-27 as the Danish side looks to make home advantage count and extend its narrow lead over the Croatian visitors in the standings, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "FC Midtjylland vs HNK Hajduk Split - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/kgAhzBh9QA6uyrqfBa8APg/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796427168000956_UECL26_MD6_FC_Midtjylland_vs_HNK_Hajduk_Split_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796260464000956_UECL26_MD6_FC_Midtjylland_vs_HNK_Hajduk_Split_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796260464000956_UECL26_MD6_FC_Midtjylland_vs_HNK_Hajduk_Split_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536088433,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094589/footlive1712/ENG/hdntl=exp=1797622488~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094589,footlive1712,ENG,none~hmac=89b37d9c2e7df3764c20c9bf91c840c17200ccb1d503b492200a7187e92e59c2/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:49 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559633,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch KAA Gent host SK Brann in the UEFA Conference League 2026-27 as two knockout-bound sides separated by just two points battle for a stronger finish and a possible place in the top eight, LIVE only on Sony LIV.",
+        "longDescription": "Watch KAA Gent host SK Brann in the UEFA Conference League 2026-27 as two knockout-bound sides separated by just two points battle for a stronger finish and a possible place in the top eight, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "KAA Gent vs SK Brann - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/lCPeNz0CSL6iH5VTP5pRYQ/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313058000956_UECL26_MD6_KAA_Gent_vs_SK_Brann_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313070000956_UECL26_MD6_KAA_Gent_vs_SK_Brann_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313070000956_UECL26_MD6_KAA_Gent_vs_SK_Brann_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536089513,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1712/ENG/hdntl=exp=1797622489~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2022316,footlive1712,ENG,none~hmac=6df1143c6d38c04402bfe30b0f3438115ff9ccc8a45b0c584820777c5fe5dca3/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:50 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559641,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch FK Jablonec face FC Iberia in the UEFA Conference League 2026-27 as the Georgian visitors look to leapfrog their Czech opponents and move into the knockout qualification places in a decisive league-phase clash, LIVE only on Sony LIV.",
+        "longDescription": "Watch FK Jablonec face FC Iberia in the UEFA Conference League 2026-27 as the Georgian visitors look to leapfrog their Czech opponents and move into the knockout qualification places in a decisive league-phase clash, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "FK Jablonec vs FC Iberia - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/pJ6I3XzMQfWtBeAnNd8e5w/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796324880000956_UECL26_MD6_FK_Jablonec_vs_FC_Iberia_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796327088000956_UECL26_MD6_FK_Jablonec_vs_FC_Iberia_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796327088000956_UECL26_MD6_FK_Jablonec_vs_FC_Iberia_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536090505,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2037141/footlive1712/ENG/hdntl=exp=1797622490~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2037141,footlive1712,ENG,none~hmac=106e5dad18942c57be8e2fd21da34963f57bb9ad13d540751f2e597bfb3120fa/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:51 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559638,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch FK Borac take on Riga FC in the UEFA Conference League 2026-27 as both sides fight to keep their knockout qualification hopes alive in a crucial final league-phase encounter, LIVE only on Sony LIV",
+        "longDescription": "Watch FK Borac take on Riga FC in the UEFA Conference League 2026-27 as both sides fight to keep their knockout qualification hopes alive in a crucial final league-phase encounter, LIVE only on Sony LIV",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "FK Borac vs Riga FC - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/jrKIOZsGTju4MxXaWpgU3w/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969554091969_UECL26_MD6_FKBorac_vs_RigaFC_live_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969554450439_UECL26_MD6_FKBorac_vs_RigaFC_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969554450439_UECL26_MD6_FKBorac_vs_RigaFC_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536091507,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1712/ENG/hdntl=exp=1797622491~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120300,footlive1712,ENG,none~hmac=91843ddb24d21ac8b9795806b8af492876e8c06c7798c82ffeec18c48f5d49bd/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:52 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559642,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch FC Nordsjælland host KuPS Kuopio in the UEFA Conference League 2026-27 as the Danish side looks to strengthen its knockout position against bottom-placed Finnish opponents determined to finish on a high, LIVE only on Sony LIV.",
+        "longDescription": "Watch FC Nordsjælland host KuPS Kuopio in the UEFA Conference League 2026-27 as the Danish side looks to strengthen its knockout position against bottom-placed Finnish opponents determined to finish on a high, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "FC Nordsjælland vs KuPS Kuopio - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/09tqCp6pRxGwJJETnMJ0ig/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796331314000956_UECL26_MD6_FC_Nordsjaelland_vs_KuPS_Kuopio_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796331384000956_UECL26_MD6_FC_Nordsjaelland_vs_KuPS_Kuopio_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796331384000956_UECL26_MD6_FC_Nordsjaelland_vs_KuPS_Kuopio_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536092564,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1712/ENG/hdntl=exp=1797622492~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120302,footlive1712,ENG,none~hmac=52d0fe6276d2ded2c5e40fee5fbc092f0f3a4e10a174d7b0c2029e20f31d890c/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:53 AM"
+          }
+        }
+      ]
+    },
+    {
+      "contentId": 1090559644,
+      "video_info": {
+        "title": "UEFA Conference League 2026-27",
+        "shortDescription": "Watch PFC CSKA Sofia host FC Thun in the UEFA Conference League 2026-27 as the Bulgarian side looks to make home advantage count against Swiss visitors sitting just one point behind in the standings, LIVE only on Sony LIV.",
+        "longDescription": "Watch PFC CSKA Sofia host FC Thun in the UEFA Conference League 2026-27 as the Bulgarian side looks to make home advantage count against Swiss visitors sitting just one point behind in the standings, LIVE only on Sony LIV.",
+        "genres": [
+          "Football"
+        ],
+        "episodeTitle": "PFC CSKA Sofia vs FC Thun - 18 Dec 2026"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/KWI_HMH5Sg6shMALnhS56g/master.m3u8",
+        "broadcast_channel": "Sony Sports Ten 2",
+        "audio_language_list": [
+          {
+            "lang_code": "ENG",
+            "lang_label": "English"
+          }
+        ],
+        "emfAttributes__audio_languages": "ENG",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "ENG",
+              "isPreferred": true,
+              "audioLanguageLabel": "English"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "18 Dec 2026, 12:55 AM",
+        "contractEndDate": "18 Dec 2026, 05:55 AM",
+        "originalAirDate": "18 Dec 2026, 01:25 AM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969556236069_UECL26_MD6_Sofia_vs_Thun_live_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969557002369_UECL26_MD6_Sofia_vs_Thun_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": null,
+        "masthead_logo": null,
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969557002369_UECL26_MD6_Sofia_vs_Thun_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "English",
+          "lang_code": "ENG",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "ENG",
+                "audioLanguageLabel": "English"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797536093504,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.42e015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=632904,AVERAGE-BANDWIDTH=632904,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_400.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=833160,AVERAGE-BANDWIDTH=833160,CODECS=\"avc1.4d401e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=837256,AVERAGE-BANDWIDTH=837256,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_600.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1344040,AVERAGE-BANDWIDTH=1344040,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_1000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2365768,AVERAGE-BANDWIDTH=2365768,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_2200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4204904,AVERAGE-BANDWIDTH=4204904,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_3800.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=4963232,AVERAGE-BANDWIDTH=4963232,CODECS=\"avc1.64002a,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=50.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_4500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3387496,AVERAGE-BANDWIDTH=3387496,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive1712/ENG/hdntl=exp=1797622493~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2094587,footlive1712,ENG,none~hmac=a97f046387435098ece9a7dd09df59e731b6d288eb43ba64e0e25de9db7cc9ab/master_3000.m3u8",
+            "Date": "Friday 18th of December 2026 01:04:54 AM"
+          }
+        }
+      ]
+    }
+  ],
   "upcoming": [
     {
       "contentId": 1090559778,
@@ -66,14 +1522,14 @@
         "originalAirDate": null
       },
       "image_cdn": {
-        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433356425918_AC26_womensU19_india_vs_Bangladesh_dated_portrait_thumb.jpg",
-        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433678371918_AC26_womensU19_india_vs_Bangladesh_dated_landscape_thumb.jpg",
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433387569918_AC26_womensU19_india_vs_Bangladesh_today_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433662474918_AC26_womensU19_india_vs_Bangladesh_today_landscape_thumb.jpg",
         "masthead_mobile_v1": null,
         "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031189/1797426761433694_ACC_Womens_U19_Asia_Cup_2026_Match_masthead_mobile_v2_984x1182_1_IND_vs_BAN.jpg",
-        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031189/1797426761026694_ACC_Womens_U19_Asia_Cup_2026_Match_Masthead_logo_IND_vs_BAN_Dated.png",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031189/1797426761095694_ACC_Womens_U19_Asia_Cup_2026_Match_Masthead_logo_IND_vs_BAN_TODAY.png",
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433678371918_AC26_womensU19_india_vs_Bangladesh_dated_landscape_thumb.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433662474918_AC26_womensU19_india_vs_Bangladesh_today_landscape_thumb.jpg"
       },
       "multiple_audio_links": []
     },
