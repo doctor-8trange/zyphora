@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "Sony Live Matches API",
-  "last_updated": "18-12-2026 23:04",
+  "last_updated": "19-12-2026 21:04",
   "app_settings": {
     "PROXY": "ON",
     "state_code": "MH",
@@ -17,7 +17,105 @@
     "SERVER_STATUS": "NORMAL",
     "USAGE_GUIDE": []
   },
-  "data": [],
+  "data": [
+    {
+      "contentId": 1090547482,
+      "video_info": {
+        "title": "Kon Honaar Crorepati",
+        "shortDescription": "Hosted by Madhuri Dixit, Kon Honar Crorepati is a thrilling Marathi quiz show where knowledge, courage and smart decisions can change lives. Contestants take on challenging questions for a chance to win a life-changing prize, while the new season raises the stakes with a fresh energy and one promise: Aata Khel Badalnar!",
+        "longDescription": "Hosted by Madhuri Dixit, Kon Honar Crorepati is a thrilling Marathi quiz show where knowledge, courage and smart decisions can change lives. Contestants take on challenging questions for a chance to win a life-changing prize, while the new season raises the stakes with a fresh energy and one promise: Aata Khel Badalnar!",
+        "genres": [
+          "Game show"
+        ],
+        "episodeTitle": "Kon Honaar Crorepati"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/HRJ8HzHmT1i-gLfLXhG2Bg/master.m3u8",
+        "broadcast_channel": "Sony Marathi",
+        "audio_language_list": [
+          {
+            "lang_code": "MAR",
+            "lang_label": "Marathi"
+          }
+        ],
+        "emfAttributes__audio_languages": "MAR",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "MAR",
+              "isPreferred": true,
+              "audioLanguageLabel": "Marathi"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "19 Dec 2026, 08:30 PM",
+        "contractEndDate": "19 Dec 2026, 10:38 PM",
+        "originalAirDate": "19 Dec 2026, 08:30 PM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031246/1797575136231179_KHC_Generic_portrait_thumb_simulcast.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031246/1797575319155179_KHC_Generic_landscape_thumb_simulcast.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031233/1797514301442729_KHC_19th_Dec_Ep60_masthead_mobile_v2.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000025996/1791381398795492_KHC_India_Masthead_Logo_newshow.png",
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031246/1797575319155179_KHC_Generic_landscape_thumb_simulcast.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "Marathi",
+          "lang_code": "MAR",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "MAR",
+                "audioLanguageLabel": "Marathi"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1797694477666,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.4d4015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=256x144,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/hdntl=exp=1797780878~acl=%2f*~id=e874551e0010438d32ed595797efaf54-1797687264412~data=hdntl,2022321,kbc181912,none,none~hmac=3389337c3ca7a3f2225fc12c76974e0bd2fbd34a5a5173479adf9bad410b38e3/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=581816,AVERAGE-BANDWIDTH=581816,CODECS=\"avc1.4d4015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/hdntl=exp=1797780878~acl=%2f*~id=e874551e0010438d32ed595797efaf54-1797687264412~data=hdntl,2022321,kbc181912,none,none~hmac=3389337c3ca7a3f2225fc12c76974e0bd2fbd34a5a5173479adf9bad410b38e3/master_350.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=735080,AVERAGE-BANDWIDTH=735080,CODECS=\"avc1.64001e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/hdntl=exp=1797780878~acl=%2f*~id=e874551e0010438d32ed595797efaf54-1797687264412~data=hdntl,2022321,kbc181912,none,none~hmac=3389337c3ca7a3f2225fc12c76974e0bd2fbd34a5a5173479adf9bad410b38e3/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=939432,AVERAGE-BANDWIDTH=939432,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/hdntl=exp=1797780878~acl=%2f*~id=e874551e0010438d32ed595797efaf54-1797687264412~data=hdntl,2022321,kbc181912,none,none~hmac=3389337c3ca7a3f2225fc12c76974e0bd2fbd34a5a5173479adf9bad410b38e3/master_700.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/hdntl=exp=1797780878~acl=%2f*~id=e874551e0010438d32ed595797efaf54-1797687264412~data=hdntl,2022321,kbc181912,none,none~hmac=3389337c3ca7a3f2225fc12c76974e0bd2fbd34a5a5173479adf9bad410b38e3/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2267688,AVERAGE-BANDWIDTH=2267688,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/hdntl=exp=1797780878~acl=%2f*~id=e874551e0010438d32ed595797efaf54-1797687264412~data=hdntl,2022321,kbc181912,none,none~hmac=3389337c3ca7a3f2225fc12c76974e0bd2fbd34a5a5173479adf9bad410b38e3/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2778568,AVERAGE-BANDWIDTH=2778568,CODECS=\"avc1.640028,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/hdntl=exp=1797780878~acl=%2f*~id=e874551e0010438d32ed595797efaf54-1797687264412~data=hdntl,2022321,kbc181912,none,none~hmac=3389337c3ca7a3f2225fc12c76974e0bd2fbd34a5a5173479adf9bad410b38e3/master_2500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3800296,AVERAGE-BANDWIDTH=3800296,CODECS=\"avc1.640028,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc181912/MAR/hdntl=exp=1797780878~acl=%2f*~id=e874551e0010438d32ed595797efaf54-1797687264412~data=hdntl,2022321,kbc181912,none,none~hmac=3389337c3ca7a3f2225fc12c76974e0bd2fbd34a5a5173479adf9bad410b38e3/master_3500.m3u8",
+            "Date": "Saturday 19th of December 2026 09:04:39 PM"
+          }
+        }
+      ]
+    }
+  ],
   "upcoming": [
     {
       "contentId": 1090558161,
@@ -80,7 +178,7 @@
     {
       "contentId": 1090558173,
       "video_info": {
-        "title": "Upcoming - DP World Women's U19 Asia Cup 2026",
+        "title": "Upcoming - India vs Sri Lanka - Final - DP World Women's U19 Asia Cup 2026",
         "shortDescription": "Watch all the action from DP World Women's U19 Asia Cup 2026, exclusively on Sony LIV.",
         "longDescription": "Watch all the action from DP World Women's U19 Asia Cup 2026, exclusively on Sony LIV.",
         "genres": [
@@ -114,21 +212,21 @@
           ],
           "subtitlesLanguages": [],
           "videoUrl": "NA",
-          "trailerUrl": "https://streaming.sonyliv.com/trailer/DASH/0752b5e89bc84600949745f17a624c85/1796308396/baseline-std-v4/U19_WOMEN_ASIA_CUP_45SEC_HOR_WOBUG_DATED_APP_03122026_hin_baseline-800300010.mpd",
+          "trailerUrl": "https://streaming.sonyliv.com/trailer/DASH/0752b5e89bc84600949745f17a624c85/1797662119/baseline-std-v4/U19_WOMEN_ASIA_CUP_45SEC_HOR_WOBUG_DATED_APP_03122026_hin_baseline-800300010.mpd",
           "hasTrailer": true
         }
       },
       "air_dates": {
         "contractStartDate": "03 Dec 2026, 06:00 PM",
-        "contractEndDate": "20 Dec 2026, 01:30 PM",
+        "contractEndDate": "20 Dec 2026, 01:20 PM",
         "originalAirDate": null
       },
       "image_cdn": {
         "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031276/1797604082300598_AC26_womens_U19_final_SL_vs_INDIA_dated_portrait_thumb.jpg",
         "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030975/1796985950718156_ACC_Womens_U19_Asia_Cup_2026_GOB_Landscape_Thumb.jpg",
         "masthead_mobile_v1": null,
-        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031280/1797610734890369_AC26_womens_U19_final_SL_vs_INDIA_masthead_mobile_v2_984x1182.jpg",
-        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031280/1797611197147369_AC26_womens_U19_final_SL_vs_INDIA_dated_masthead_logo.png",
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031288/1797661085524140_ACC_Womens_U19_Asia_Cup_2026_Match_masthead_mobile_v2_984x1182_1.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031288/1797661085320140_ACC_Womens_U19_Asia_Cup_2026_Match_Masthead_logo_SL_vs_IND_Dated.png",
         "circular_image": null,
         "image_600x900_clean": null,
         "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030975/1796985950718156_ACC_Womens_U19_Asia_Cup_2026_GOB_Landscape_Thumb.jpg"
