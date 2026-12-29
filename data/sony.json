@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "Sony Live Matches API",
-  "last_updated": "28-12-2026 23:04",
+  "last_updated": "29-12-2026 21:04",
   "app_settings": {
     "PROXY": "ON",
     "state_code": "MH",
@@ -17,8 +17,164 @@
     "SERVER_STATUS": "NORMAL",
     "USAGE_GUIDE": []
   },
-  "data": [],
+  "data": [
+    {
+      "contentId": 1090538390,
+      "video_info": {
+        "title": "Kaun Banega Crorepati",
+        "shortDescription": "Kaun Banega Crorepati Season 18 is here on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns, championing the power of applied knowledge with the new theme, “Sochna Padega.” In a world where information is everywhere, what matters is how you apply it. Watch every episode, play along live on Sony LIV, answer questions in real time, and stand a chance to win exciting prizes.",
+        "longDescription": "Kaun Banega Crorepati Season 18 is here on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns, championing the power of applied knowledge with the new theme, “Sochna Padega.” In a world where information is everywhere, what matters is how you apply it. Watch every episode, play along live on Sony LIV, answer questions in real time, and stand a chance to win exciting prizes.",
+        "genres": [
+          "Game show"
+        ],
+        "episodeTitle": "Kaun Banega Crorepati"
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": "https://dai.google.com/ssai/event/275o2m1SSRGJAqHCQfrzbQ/master.m3u8",
+        "broadcast_channel": "SET",
+        "audio_language_list": [
+          {
+            "lang_code": "HIN",
+            "lang_label": "Hindi"
+          }
+        ],
+        "emfAttributes__audio_languages": "HIN",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD",
+          "videoType": "FULL_HD",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "HIN",
+              "isPreferred": true,
+              "audioLanguageLabel": "Hindi"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA"
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "29 Dec 2026, 08:30 PM",
+        "contractEndDate": "29 Dec 2026, 10:56 PM",
+        "originalAirDate": "29 Dec 2026, 08:30 PM"
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031347/1797858408127853_KBC_Juniors_portrait_thumb_simulcast.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031347/1797858555796853_KBC_Juniors_landscape_thumb_simulcast.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031586/1798548088276905_KBC_S18_EP92_masthead_mobile_v2.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000023833/1789128836326288_KBC25_26_3_Masthead_Logo.png",
+        "circular_image": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000021694/1785652805162510_KBC25_26_3_Circular_Image.jpg",
+        "image_600x900_clean": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000022004/1786370266203134_KBC25_26_3_600x900_clean_Airtel_Portrait.jpg",
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031347/1797858555796853_KBC_Juniors_landscape_thumb_simulcast.jpg"
+      },
+      "multiple_audio_links": [
+        {
+          "language": "Hindi",
+          "lang_code": "HIN",
+          "data": {
+            "Device_Type": "SONY_PRO_MAX",
+            "message": "success",
+            "Playback_videoURL": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/master.m3u8",
+            "WIDEVINE": null,
+            "STREAMING_TYPE": true,
+            "audioLanguages": [
+              {
+                "audioLanguageName": "HIN",
+                "audioLanguageLabel": "Hindi"
+              }
+            ],
+            "dai_asset_key": "unavailable",
+            "Maximum_Video_Quality": "SDR",
+            "Maximum_Resolution": "FULL_HD",
+            "trailer_url": "",
+            "systemTime": 1798558476631,
+            "additionalDataJson": {
+              "adServer": "GAM",
+              "ad_stack": "MT-SSB",
+              "audioCodec": "AAC",
+              "audio_quality": "STEREO",
+              "enc_format": "HLS",
+              "fps": 50,
+              "isDaiKey": false,
+              "partners": [
+                "ALL"
+              ],
+              "resolution": "FULL_HD",
+              "videoCodec": "H264",
+              "video_quality": "SDR"
+            },
+            "Status_code": 200,
+            "content_type": "application/json; charset=utf-8",
+            "auto_streams": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=428552,AVERAGE-BANDWIDTH=428552,CODECS=\"avc1.4d4015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=256x144,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/hdntl=exp=1798644877~acl=%2f*~id=60998ee08c0807da71f4b86a0635c321-1798557262316~data=hdntl,2022321,kbc182912,HIN,none~hmac=7fe216d871f1f4b6aad749cf95e47a08ec4cd6b010662cdce08a0c4ca0b4a8aa/master_200.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=581816,AVERAGE-BANDWIDTH=581816,CODECS=\"avc1.4d4015,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=426x240,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/hdntl=exp=1798644877~acl=%2f*~id=60998ee08c0807da71f4b86a0635c321-1798557262316~data=hdntl,2022321,kbc182912,HIN,none~hmac=7fe216d871f1f4b6aad749cf95e47a08ec4cd6b010662cdce08a0c4ca0b4a8aa/master_350.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=735080,AVERAGE-BANDWIDTH=735080,CODECS=\"avc1.64001e,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/hdntl=exp=1798644877~acl=%2f*~id=60998ee08c0807da71f4b86a0635c321-1798557262316~data=hdntl,2022321,kbc182912,HIN,none~hmac=7fe216d871f1f4b6aad749cf95e47a08ec4cd6b010662cdce08a0c4ca0b4a8aa/master_500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=939432,AVERAGE-BANDWIDTH=939432,CODECS=\"avc1.64001f,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=854x480,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/hdntl=exp=1798644877~acl=%2f*~id=60998ee08c0807da71f4b86a0635c321-1798557262316~data=hdntl,2022321,kbc182912,HIN,none~hmac=7fe216d871f1f4b6aad749cf95e47a08ec4cd6b010662cdce08a0c4ca0b4a8aa/master_700.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1552456,AVERAGE-BANDWIDTH=1552456,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=960x540,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/hdntl=exp=1798644877~acl=%2f*~id=60998ee08c0807da71f4b86a0635c321-1798557262316~data=hdntl,2022321,kbc182912,HIN,none~hmac=7fe216d871f1f4b6aad749cf95e47a08ec4cd6b010662cdce08a0c4ca0b4a8aa/master_1300.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2267688,AVERAGE-BANDWIDTH=2267688,CODECS=\"avc1.640020,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/hdntl=exp=1798644877~acl=%2f*~id=60998ee08c0807da71f4b86a0635c321-1798557262316~data=hdntl,2022321,kbc182912,HIN,none~hmac=7fe216d871f1f4b6aad749cf95e47a08ec4cd6b010662cdce08a0c4ca0b4a8aa/master_2000.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2778568,AVERAGE-BANDWIDTH=2778568,CODECS=\"avc1.640028,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/hdntl=exp=1798644877~acl=%2f*~id=60998ee08c0807da71f4b86a0635c321-1798557262316~data=hdntl,2022321,kbc182912,HIN,none~hmac=7fe216d871f1f4b6aad749cf95e47a08ec4cd6b010662cdce08a0c4ca0b4a8aa/master_2500.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=3800296,AVERAGE-BANDWIDTH=3800296,CODECS=\"avc1.640028,mp4a.40.2\",PROGRAM-ID=1,RESOLUTION=1920x1080,FRAME-RATE=25.000\nhttps://sonyeventsglobal.akamaized.net/hls/live/2022321/kbc182912/HIN/hdntl=exp=1798644877~acl=%2f*~id=60998ee08c0807da71f4b86a0635c321-1798557262316~data=hdntl,2022321,kbc182912,HIN,none~hmac=7fe216d871f1f4b6aad749cf95e47a08ec4cd6b010662cdce08a0c4ca0b4a8aa/master_3500.m3u8",
+            "Date": "Tuesday 29th of December 2026 09:04:38 PM"
+          }
+        }
+      ]
+    }
+  ],
   "upcoming": [
+    {
+      "contentId": 1090561087,
+      "video_info": {
+        "title": "Upcoming: Who's Free Today??? Dil. Dosti. Cricket",
+        "shortDescription": "Tune in for candid conversations, nonstop cricket banter and shared love of the game on Who's Free Today???, exclusively on Sony LIV.",
+        "longDescription": "Tune in for candid conversations, nonstop cricket banter and shared love of the game on Who's Free Today???, exclusively on Sony LIV.",
+        "genres": [
+          "Cricket"
+        ],
+        "episodeTitle": ""
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": null,
+        "broadcast_channel": "Sony Sports Ten 5",
+        "audio_language_list": [
+          {
+            "lang_code": "HIN",
+            "lang_label": "Hindi"
+          }
+        ],
+        "emfAttributes__audio_languages": "HIN",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD1",
+          "videoType": "FULL_HD1",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "HIN",
+              "isPreferred": true,
+              "audioLanguageLabel": "Hindi",
+              "type": "main"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA",
+          "trailerUrl": "https://streaming.sonyliv.com/trailer/DASH/94a28f39b4a748b3a6afc2fe6b4e1ff0/1798546507/baseline-std-v4/WFT_MAIN_FILM_62_SEC_HOR_WOBUG_DATED_APP_29122026_hin_baseline-800300010.mpd",
+          "hasTrailer": true
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "29 Dec 2026, 05:00 PM",
+        "contractEndDate": "16 Jan 2027, 11:59 PM",
+        "originalAirDate": null
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031551/1798456890477583_WFT_Promo_portrait_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031582/1798545943517882_WFT_Promo_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031548/1798453956465337_DIL_DOSTI_CRICKET_GOB_masthead_mobile_v2_984x1182.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031548/1798453956226337_DIL_DOSTI_CRICKET_GOB_Masthead_logo_Dated.png",
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031582/1798545943517882_WFT_Promo_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": []
+    },
     {
       "contentId": 1090560866,
       "video_info": {
@@ -70,14 +226,14 @@
         "originalAirDate": null
       },
       "image_cdn": {
-        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031457/1798189804805382_sports_promo_landscape_thumb.jpg",
-        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031457/1798189804805382_sports_promo_landscape_thumb.jpg",
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031597/1798553127092339_26Ke_khaas_26_dated_portrait_Thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031597/1798553199155339_26Ke_khaas_26_dated_landscape_thumb.jpg",
         "masthead_mobile_v1": null,
-        "masthead_mobile_v2": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031597/1798552126528339_26Ke_khaas_26_masthead_mobile_v2.jpg",
         "masthead_logo": null,
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031457/1798189804805382_sports_promo_landscape_thumb.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031597/1798553199155339_26Ke_khaas_26_dated_landscape_thumb.jpg"
       },
       "multiple_audio_links": []
     },
@@ -131,11 +287,69 @@
         "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031545/1798449279878407_ISL_Bengaluru-FC-vs-Kerala-Blasters-FC_Promo_DDT_portrait_thumb.jpg",
         "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031545/1798449347291407_ISL_Bengaluru-FC-vs-Kerala-Blasters-FC_Promo_DDT_landscape_thumb.jpg",
         "masthead_mobile_v1": null,
+        "masthead_mobile_v2": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031549/1798454663318455_Indian_Super_League_2026_Match_masthead_mobile_v2_984x1182_Bengaluru_FC_vs_Kerala_Blasters_FC.jpg",
+        "masthead_logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031549/1798454662281455_Indian_Super_League_2026_Match_Masthead_logo_Bengaluru_FC_vs_Kerala_Blasters_FC_DATED.png",
+        "circular_image": null,
+        "image_600x900_clean": null,
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031545/1798449347291407_ISL_Bengaluru-FC-vs-Kerala-Blasters-FC_Promo_DDT_landscape_thumb.jpg"
+      },
+      "multiple_audio_links": []
+    },
+    {
+      "contentId": 1090561091,
+      "video_info": {
+        "title": "Upcoming - Australian Open 2027",
+        "shortDescription": "Watch the Australian Open 2027 as the world's finest tennis stars battle for Grand Slam glory, only on Sony LIV.",
+        "longDescription": "Watch the Australian Open 2027 as the world's finest tennis stars battle for Grand Slam glory, only on Sony LIV.",
+        "genres": [
+          "Tennis"
+        ],
+        "episodeTitle": ""
+      },
+      "stream_info": {
+        "Maximum_Video_Quality": "SDR",
+        "dai_asset_key": null,
+        "broadcast_channel": "Sony Sports Ten 5",
+        "audio_language_list": [
+          {
+            "lang_code": "HIN",
+            "lang_label": "Hindi"
+          }
+        ],
+        "emfAttributes__audio_languages": "HIN",
+        "platformVariants": {
+          "assetType": "MASTER",
+          "assetName": "VOD_FULL_HD1",
+          "videoType": "FULL_HD1",
+          "audioLanguages": [
+            {
+              "audioId": 1,
+              "audioLanguageName": "HIN",
+              "isPreferred": true,
+              "audioLanguageLabel": "Hindi",
+              "type": "main"
+            }
+          ],
+          "subtitlesLanguages": [],
+          "videoUrl": "NA",
+          "trailerUrl": "https://streaming.sonyliv.com/trailer/DASH/564a45246f834d4fbe525a49771977c5/1798548689/baseline-std-v4/AO_50_SEC_HOR_WOBUG_DATED_APP_29122026_hin_baseline-800300010.mpd",
+          "hasTrailer": true
+        }
+      },
+      "air_dates": {
+        "contractStartDate": "29 Dec 2026, 06:00 PM",
+        "contractEndDate": "31 Jan 2027, 11:59 PM",
+        "originalAirDate": null
+      },
+      "image_cdn": {
+        "portrait_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031591/1798551796294980_AO27_promo_landscape_thumb.jpg",
+        "thumbnail": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031591/1798551796294980_AO27_promo_landscape_thumb.jpg",
+        "masthead_mobile_v1": null,
         "masthead_mobile_v2": null,
         "masthead_logo": null,
         "circular_image": null,
         "image_600x900_clean": null,
-        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031545/1798449347291407_ISL_Bengaluru-FC-vs-Kerala-Blasters-FC_Promo_DDT_landscape_thumb.jpg"
+        "landscape_thumb": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031591/1798551796294980_AO27_promo_landscape_thumb.jpg"
       },
       "multiple_audio_links": []
     },
